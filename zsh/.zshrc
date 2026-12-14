@@ -21,12 +21,13 @@ source ~/.config/zsh/rsync.plugin.zsh
 alias la='ls -lah'
 alias ssh='ssh -A'
 alias yc='yay -Sc'
-alias git='LANG=en_US git'
-alias git-cleanup-local='LANG=en_US git branch --merged | grep -v master | xargs git branch -D'
-alias git-cleanup-dry='LANG=en_US git branch -r --merged | grep -v master | sed "s/origin\///" | xargs -n 1 echo'
-alias git-cleanup-remote='LANG=en_US git branch -r --merged | grep -v master | sed "s/origin\///" | xargs -n 1 git push --delete origin'
-alias pcoff='pre-commit uninstall && pre-commit uninstall --hook-type commit-msg'
-alias pcon='pre-commit install -f && pre-commit install --hook-type commit-msg -f'
+# alias git='LANG=en_US git'
+alias gcl='LANG=en_US git branch --merged | grep -v master | xargs git branch -D'
+alias gcd='LANG=en_US git branch -r --merged | grep -v master | sed "s/origin\///" | xargs -n 1 echo'
+alias gcr='LANG=en_US git branch -r --merged | grep -v master | sed "s/origin\///" | xargs -n 1 git push --delete origin'
+alias http-server='python3 -m http.server 8000'
+# alias pcoff='pre-commit uninstall && pre-commit uninstall --hook-type commit-msg'
+# alias pcon='pre-commit install -f && pre-commit install --hook-type commit-msg -f'
 
 # Emacs-style command line editing
 bindkey -e
